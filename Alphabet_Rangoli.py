@@ -1,6 +1,6 @@
 def print_rangoli(size):
     # your code goes here
-    alphabhet = [chr(i) for i in range(93 , 123)]
+    alphabhet = [chr(i) for i in range(97 , 97 + size)]
     alphabhet = alphabhet[:size]
     indices = list(range(size))
     indices = indices[:-1] + indices[::-1]
